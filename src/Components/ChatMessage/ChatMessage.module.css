@@ -1,0 +1,32 @@
+/* Chat Messages Container */
+
+.chat_box {
+    height: 300px;
+    overflow-y: auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* User Message Bubble */
+
+.user_message {
+    align-self: flex-end;
+    background: #00e5ff;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 18px 18px 0 18px;
+    max-width: 80%;
+}
+
+/* Bot Message Bubble */
+
+.bot_message {
+    align-self: flex-start;
+    background: #f1f1f1;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 18px 18px 18px 0;
+    max-width: 80%;
+}

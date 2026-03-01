@@ -1,0 +1,49 @@
+.skill_item {
+    background: linear-gradient(145deg, #a9c687, #920c58);
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    transition: 0.4s ease;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.skill_item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(0, 229, 255, 0.4);
+}
+
+/* Title */
+
+.skill_item h3 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+/* Skill List */
+
+.skill_item ul {
+    list-style: none;
+    justify-content: center;
+    gap: 18px;
+    padding: 0;
+    padding: 0;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+/* Icons */
+
+.skill_item ul li svg {
+    font-size: 28px;
+    color: #00e5ff;
+    transition: 0.3s ease;
+}
+
+/* Hover Animation */
+
+.skill_item ul li svg:hover {
+    transform: scale(1.3);
+    filter: drop-shadow(0 0 8px #00e5ff);
+}

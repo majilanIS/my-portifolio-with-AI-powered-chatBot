@@ -1,0 +1,75 @@
+/* Floating Chat Button */
+
+.chatbot_button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #00e5ff;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.6);
+    transition: 0.3s ease;
+    z-index: 999;
+}
+
+.chatbot_button:hover {
+    transform: scale(1.1);
+}
+
+/* Chat Container */
+
+.chatbot_container {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 320px;
+    background: #1e293b;
+    color: white;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+    animation: fadeIn 0.3s ease;
+    z-index: 998;
+}
+
+.chatbot_header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.restart {
+    border: none;
+    padding: 6px 14px;
+    border-radius: 8px;
+    background: #00e5ff;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: 13px;
+}
+
+.restart:hover {
+    transform: scale(1.05);
+}
+
+
+/* Animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
